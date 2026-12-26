@@ -1,0 +1,18 @@
+
+# Gmail API credentials
+credentials.json
+token.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Private data
+data/
+
+# Environment variables
+.env
